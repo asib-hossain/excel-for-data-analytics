@@ -4,6 +4,8 @@
 
 A beginner-friendly, practical guide to Microsoft Excel for Data Analytics. Learn step by step, practise with realistic examples, and return whenever you need a quick refresher.
 
+**Part of the wider learning library:** [Data Analytics Library](https://github.com/asib-hossain/data-analytics-library)
+
 ## Learning path
 
 | Stage | Focus | Start here |
