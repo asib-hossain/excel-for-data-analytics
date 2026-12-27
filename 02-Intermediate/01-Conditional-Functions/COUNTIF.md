@@ -4,7 +4,7 @@
 
 The `COUNTIF` function counts cells that match one condition.
 
-For example, we can use COUNTIF to count how many orders belong to the East region or how many orders have a Paid status.
+For example, we can use COUNTIF to count how many orders belong to one region or how many orders have a Paid status.
 
 ## Syntax
 
@@ -16,6 +16,17 @@ For example, we can use COUNTIF to count how many orders belong to the East regi
 
 - `range`: The cells where Excel checks the condition.
 - `criteria`: The condition that Excel needs to check.
+
+**Example:**
+
+```excel
+=COUNTIF(A2:A5,"East")
+```
+
+Here:
+
+- `A2:A5` is the range where Excel checks the region.
+- `"East"` is the condition.
 
 ## Example Data
 
@@ -43,9 +54,9 @@ For example, we can use COUNTIF to count how many orders belong to the East regi
 
 **Explanation**
 
-- `A2:A5` is the Region column.
+- `A2:A5` checks the Region column.
 - `"East"` is the condition.
-- Excel counts each cell in A2:A5 that contains East.
+- Excel counts each cell where the region is East.
 
 **Matching Cells**
 
@@ -77,13 +88,22 @@ This formula checks the Payment Status column and counts how many cells contain 
 
 ## Example 3: Count Using a Cell Reference
 
-If cell `E2` contains `East`, use this formula:
+Assume the region name is written in cell `E2`.
+
+**Formula**
 
 ```excel
 =COUNTIF(A2:A5,E2)
 ```
 
-Excel uses the value in E2 as the condition. If you change E2 to West, the formula counts West instead.
+If `E2` contains East, the output is `3`. If you change E2 to West, the formula counts West instead.
+
+## COUNTIF vs COUNTIFS
+
+| Function | What it does | Conditions |
+|---|---|---:|
+| COUNTIF | Counts cells that match one condition | One |
+| COUNTIFS | Counts cells/rows that match multiple conditions | Two or more |
 
 ## When to Use COUNTIF
 
@@ -96,10 +116,10 @@ We use COUNTIF to:
 
 ## Important Notes
 
-- COUNTIF checks only one condition.
+- COUNTIF checks one condition.
 - COUNTIF counts matching cells; it does not add their values.
 - Text conditions should be written inside double quotation marks.
 - You can use a cell reference, such as `E2`, instead of typing the condition directly.
-- COUNTIF can also use criteria such as `">100"` or `"Paid"`.
+- COUNTIF can also use criteria such as `">100"` or `"<>Paid"`.
 
 **Remember:** COUNTIF counts cells that match one condition.
