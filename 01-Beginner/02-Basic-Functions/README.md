@@ -8,3 +8,4 @@ Basic functions perform common calculations on numeric data.
 - [MIN](MIN.md)
 - [MAX](MAX.md)
 - [COUNT](COUNT.md)
+- [ROUND](ROUND.md)
